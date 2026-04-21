@@ -1,0 +1,31 @@
+.zombie-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+/* Zombie sprite animation */
+
+.zombie-sprite {
+  width: 64px;       /* frame width */
+  height: 64px;      /* frame height */
+
+  background-image: url("/images/zombie-sprite.png");
+  
+
+  image-rendering: pixelated;
+
+  animation: zombieWalk 0.8s steps(6) infinite;
+}
+
+/* Moves across all 6 frames */
+
+@keyframes zombieWalk {
+  from {
+    background-position: 0px;
+  }
+
+  to {
+    background-position: -384px;
+  }
+}

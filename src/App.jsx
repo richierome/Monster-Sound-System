@@ -1,4 +1,5 @@
 import "./App.css";
+import ZombieSprite from "./components/ZombieSprite";
 
 function App() {
   const base = import.meta.env.BASE_URL;
@@ -12,17 +13,17 @@ function App() {
         <p style={{ fontWeight: "bold" }}>Live Audio by Dave Lopez</p>
 
         <div className="image-box-title" style={{ paddingTop: "2rem" }}>
+          
           <img src={base + "images/mixer3.jpg"} alt="Live mixing setup" />
         </div>
       </section>
 
       {/* Bio Section */}
       <section className="section bio">
-        <h2 style={{ fontWeight: "bold" }}>About Me</h2>
+        <h2 style={{ fontWeight: "bold" }}>Areas of Service:</h2>
 
         <p>
-          Areas of Service: Inland Empire, Orange County, and Los Angeles County.<br /><br />
-          Based in Riverside, California.<br /><br />
+          Inland Empire, Orange County, and Los Angeles County.<br /><br />
 
           I am a professional live audio engineer specializing in concerts, punk rock shows, and a wide range of social and live events. I am committed to delivering clear, powerful sound that enhances every performance and creates a memorable experience for audiences.<br /><br />
 
@@ -68,12 +69,13 @@ function App() {
       {/* Contact Section */}
       <section className="section contact">
         <h2 style={{ fontWeight: "bold" }}>Contact</h2>
-
         <p style={{ fontWeight: "bold" }}>
           <a href="mailto:m.mash.dl46@gmail.com" style={{ color: "white" }}>
             m.mash.dl46@gmail.com
           </a>
         </p>
+
+        <ZombieSprite />
       </section>
 
     </div>
